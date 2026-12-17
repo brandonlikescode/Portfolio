@@ -7,3 +7,4 @@ Showcases an interactive map with county data that showcases the following
 -Filters by Status
 -Bar Chart for top 10 counties with no vehicle rate
 Inolves Dax useage to created categories to display certain factors. 
+Data is a mixture of internals and data collected from the ACS 5 year estimates that involves all the counties in Texas.
